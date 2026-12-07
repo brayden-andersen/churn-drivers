@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data and local database: too big for GitHub
+data/
+*.duckdb
