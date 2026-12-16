@@ -9,3 +9,5 @@
 - Hacker News: no story or comment for 90 days after a user's last post.
 
 **Status:** work in progress.
+
+**KKBox user table:** 968,433 of 970,960 members (2,527 had no payment before March 2017). Churn rate 8.9%.
